@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bitcoin — the original</title>
+  <meta name="description" content="A friendly tour of Bitcoin: live price, history, halvings, and how it works." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23f7931a'/><text x='50%25' y='54%25' text-anchor='middle' font-family='Georgia' font-size='44' fill='white' font-weight='700'>%E2%82%BF</text></svg>" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="logo" aria-hidden="true">₿</div>
+      <h1>Bitcoin</h1>
+      <p class="tagline">Peer-to-peer electronic cash. Open, neutral, and running every ten minutes since January 3, 2009.</p>
+      <div class="price-card" id="price-card">
+        <div class="price-label">Live price (USD)</div>
+        <div class="price-value" id="price">…</div>
+        <div class="price-meta">
+          <span id="change" class="change">…</span>
+          <span class="sep">·</span>
+          <span>Mkt cap <strong id="mcap">…</strong></span>
+          <span class="sep">·</span>
+          <span>Updated <span id="updated">…</span></span>
+        </div>
+        <div class="price-source">data: CoinGecko</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="what">
+      <h2>What is it?</h2>
+      <p>Bitcoin is a decentralized digital currency. No company runs it, no government issues it. Transactions are validated by a global network of computers and recorded on a public ledger called the blockchain. The supply is hard-capped at 21 million coins.</p>
+    </section>
+
+    <section id="facts">
+      <h2>Key facts</h2>
+      <div class="facts-grid" id="facts-grid"></div>
+    </section>
+
+    <section id="how">
+      <h2>How it works, in four pieces</h2>
+      <ol class="how-list" id="how-list"></ol>
+    </section>
+
+    <section id="halvings">
+      <h2>The halvings</h2>
+      <p>Roughly every four years (every 210,000 blocks) the reward miners get for producing a block is cut in half. That's the schedule that takes Bitcoin from inflationary issuance to a fixed supply.</p>
+      <table class="halvings" id="halvings-table">
+        <thead><tr><th>Date</th><th>Block</th><th>New reward</th><th>Note</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="timeline">
+      <h2>Timeline</h2>
+      <ul class="timeline" id="timeline-list"></ul>
+    </section>
+
+    <section id="links">
+      <h2>Go deeper</h2>
+      <ul class="links">
+        <li><a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">The original whitepaper (Satoshi Nakamoto, 2008)</a></li>
+        <li><a href="https://bitcoin.org" target="_blank" rel="noopener">bitcoin.org</a></li>
+        <li><a href="https://mempool.space" target="_blank" rel="noopener">mempool.space — live network explorer</a></li>
+        <li><a href="https://www.coingecko.com/en/coins/bitcoin" target="_blank" rel="noopener">CoinGecko market data</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Educational only. Not investment advice. Bitcoin is volatile.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
